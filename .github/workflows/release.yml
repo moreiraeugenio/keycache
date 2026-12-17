@@ -43,7 +43,7 @@ jobs:
       # Tags and creates the release when the pushed commit is a merged
       # release PR; does nothing otherwise. PR management belongs to
       # open-release-pr.yml, so it is skipped here.
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.2
         id: release
         with:
           config-file: release-please-config.json
