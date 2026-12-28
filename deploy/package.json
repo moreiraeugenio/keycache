@@ -3,6 +3,6 @@
   "private": true,
   "description": "Deploy CLIs for .github/workflows/deploy-site.yml, isolated from the app's dependencies",
   "devDependencies": {
-    "vercel": "^69.6.1"
+    "vercel": "^69.10.0"
   }
 }
