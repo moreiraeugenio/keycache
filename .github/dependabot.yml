@@ -28,6 +28,13 @@ updates:
         update-types:
           - minor
           - patch
+    # typescript-eslint does not accept TypeScript 7 yet, so the major bump fails
+    # at npm ci. typescript-7-watch.yml opens an issue when that changes; remove
+    # this rule and that workflow together.
+    ignore:
+      - dependency-name: typescript
+        update-types:
+          - version-update:semver-major
 
   # Vercel CLI used by .github/workflows/deploy-site.yml. Kept out of the app's
   # package.json so contributors don't install it to work on the app.
